@@ -1,0 +1,216 @@
+(footprint "NEO6M"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a4881179-a6c9-42bb-a8ef-4c772019dfd7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "NEO6M"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7c8eae3-6b10-4150-b72c-c91750035e4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6085458b-210a-493c-97a5-1f77f0af4843")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e28fdff7-be9d-44ce-94ee-418dea4eda26")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.8 16.5)
+		(end 25.2 16.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3d60c7e-546d-4b49-be9f-7fb57e967bc9")
+	)
+	(fp_line
+		(start 25.2 -8.5)
+		(end -9.8 -8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a20ac0b7-1172-4e05-808f-e4981f3df6a0")
+	)
+	(fp_line
+		(start 25.2 16.5)
+		(end 25.2 -8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5d92f39-927b-4d8e-9d9c-79570e37f984")
+	)
+	(fp_rect
+		(start 14.5 -7.5)
+		(end 18.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5747f5c5-c44b-43f8-b6a3-c3f35bf4341e")
+	)
+	(fp_rect
+		(start -10.05 -8.75)
+		(end 25.45 16.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2c02a068-7274-43e5-8eb7-abe322155cf5")
+	)
+	(fp_text user "ANT"
+		(at 15.1 -2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "38acec1b-320a-4fff-ba01-25b3024c9482")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "VCC"
+		(at 20.1 0.4 180)
+		(layer "F.SilkS")
+		(uuid "5fbaa2df-dfed-484f-81f7-f5b800cda061")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "RX"
+		(at 20.1 2.94 180)
+		(layer "F.SilkS")
+		(uuid "231085c4-924e-4371-b728-ff4633d5cef1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "TX"
+		(at 20.1 5.48 180)
+		(layer "F.SilkS")
+		(uuid "acc640ac-73b4-434d-81f0-7d4de7b8f31b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 20.1 8.02 180)
+		(layer "F.SilkS")
+		(uuid "98df1d72-efe6-4bfd-83dd-94a6af5abab2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 22.8 -6.1)
+		(size 4.4 4.4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(uuid "7fecbedb-1582-4b58-afa7-8676ee636297")
+	)
+	(pad "" np_thru_hole circle
+		(at 22.8 14.1)
+		(size 4.4 4.4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(uuid "f0273e17-b57f-4019-8372-57ef8dd89ece")
+	)
+	(pad "1" thru_hole rect
+		(at 23.4 0.39)
+		(size 2.3 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "f045bb7b-71e1-4f0b-aabb-3ffc6a0b67a8")
+	)
+	(pad "2" thru_hole oval
+		(at 23.4 2.93)
+		(size 2.3 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "24153d1e-c0c9-4a8a-bcc5-557d9eac3db1")
+	)
+	(pad "3" thru_hole oval
+		(at 23.4 5.47)
+		(size 2.3 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "f870936a-f462-4be5-9012-08fc6ce53dc1")
+	)
+	(pad "4" thru_hole oval
+		(at 23.4 8.01)
+		(size 2.3 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "24adcf12-1f5d-4753-bb75-92f689c92584")
+	)
+	(embedded_fonts no)
+)
